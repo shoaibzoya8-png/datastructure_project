@@ -1,0 +1,4 @@
+C:/Users/PMLS/OneDrive/Desktop/ecom_project/backend/build/CMakeFiles/shoply_backend.dir
+C:/Users/PMLS/OneDrive/Desktop/ecom_project/backend/build/CMakeFiles/test_dsa.dir
+C:/Users/PMLS/OneDrive/Desktop/ecom_project/backend/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/PMLS/OneDrive/Desktop/ecom_project/backend/build/CMakeFiles/ZERO_CHECK.dir
