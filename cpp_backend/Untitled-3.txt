@@ -1,0 +1,2 @@
+cd c:\Users\PMLS\OneDrive\Desktop\ecom_project\cpp_backend
+g++ -std=c++17 -O2 main.cpp -o backend.exe
